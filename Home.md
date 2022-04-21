@@ -13,3 +13,5 @@ Since we launched on April 1st, **all new users must be invited into existing or
 If you would like to invite someone on your team to your organization you must use the **“invite your team”** button in ZenHub. From there, you can either have an invitation email sent to them or copy a link that they can use to join your organization.
 
 **Important**: Users can no longter sign up using their GitHub account but through email or google SSO. Once in ZenHub, anyone can connect their GitHub account and import issues as normal.
+
+https://github.com/ZenHubHQ/zenhub-test-4/issues/680
